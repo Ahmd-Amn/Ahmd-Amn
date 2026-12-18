@@ -1,89 +1,125 @@
-&lt;svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="330" viewBox="0 0 1000 330"&gt;
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="340" viewBox="0 0 1000 340">
 
-  &lt;defs&gt;
-    &lt;clipPath id="typing"&gt;
-      &lt;rect x="0" y="0" width="0" height="330"&gt;
-        &lt;animate attributeName="width"
-                 from="0" to="1000"
-                 dur="3s" fill="freeze"/&gt;
-      &lt;/rect&gt;
-    &lt;/clipPath&gt;
-  &lt;/defs&gt;
-
-  &lt;!-- Terminal background --&gt;
-  &lt;rect width="1000" height="330" rx="14" fill="#141416"/&gt;
-  &lt;rect x="1" y="1" width="998" height="328" rx="14"
-        fill="none" stroke="#3F3F46"/&gt;
-
-  &lt;!-- Title bar --&gt;
-  &lt;path d="M14 0 H986 Q1000 0 1000 14 V48 H0 V14 Q0 0 14 0"
-        fill="#27272A"/&gt;
-
-  &lt;circle cx="24" cy="24" r="6" fill="#F43F5E"/&gt;
-  &lt;circle cx="44" cy="24" r="6" fill="#FBBF24"/&gt;
-  &lt;circle cx="64" cy="24" r="6" fill="#34D399"/&gt;
-
-  &lt;g font-family="'Press Start 2P', 'Courier New', monospace"&gt;
-
-    &lt;text x="500" y="29" text-anchor="middle"
-          font-size="15" fill="#A1A1AA"&gt;
-      amin@crimson: ~
-    &lt;/text&gt;
-
-    &lt;!-- Command --&gt;
-    &lt;text x="30" y="85" font-size="18" fill="#F43F5E"&gt;
-      amin@crimson:~$
-      &lt;tspan fill="#FAFAFA"&gt; whoami&lt;/tspan&gt;
-    &lt;/text&gt;
-
-    &lt;!-- Animated introduction --&gt;
-    &lt;g font-size="18" fill="#E4E4E7"&gt;
-
-      &lt;text x="30" y="125" opacity="0"&gt;
-        Hey, I'm Ahmad Amin.
-        &lt;set attributeName="opacity" to="1" begin="0.3s"/&gt;
-      &lt;/text&gt;
-
-      &lt;text x="30" y="165" opacity="0"&gt;
-        I'm a developer with technical skills in web development.
-        &lt;set attributeName="opacity" to="1" begin="1s"/&gt;
-      &lt;/text&gt;
-
-      &lt;text x="30" y="195" opacity="0"&gt;
-        I enjoy experimenting with AI, exploring Linux,
-        &lt;set attributeName="opacity" to="1" begin="2s"/&gt;
-      &lt;/text&gt;
-
-      &lt;text x="30" y="225" opacity="0"&gt;
-        and discovering new technologies.
-        &lt;set attributeName="opacity" to="1" begin="3s"/&gt;
-      &lt;/text&gt;
-
-      &lt;text x="30" y="265" fill="#FB7185" opacity="0"&gt;
-        Always curious. Always learning.
-        &lt;set attributeName="opacity" to="1" begin="4s"/&gt;
-      &lt;/text&gt;
-
-    &lt;/g&gt;
-
-    &lt;!-- Final terminal prompt --&gt;
-    &lt;g opacity="0"&gt;
-      &lt;set attributeName="opacity" to="1" begin="4.5s"/&gt;
-
-      &lt;text x="30" y="305" font-size="18" fill="#F43F5E"&gt;
-        amin@crimson:~$
-      &lt;/text&gt;
-
-      &lt;!-- Infinite blinking cursor --&gt;
-      &lt;rect x="205" y="289" width="11" height="19" fill="#F43F5E"&gt;
-        &lt;animate attributeName="opacity"
-                 values="1;0"
-                 dur="0.8s"
+  <defs>
+    <clipPath id="line1">
+      <rect width="0" height="340">
+        <animate attributeName="width"
+                 from="0" to="260"
+                 begin="0.5s" dur="1s"
                  calcMode="discrete"
-                 repeatCount="indefinite"/&gt;
-      &lt;/rect&gt;
-    &lt;/g&gt;
+                 fill="freeze"/>
+      </rect>
+    </clipPath>
 
-  &lt;/g&gt;
-&lt;/svg&gt;
+    <clipPath id="line2">
+      <rect width="0" height="340">
+        <animate attributeName="width"
+                 values="0;100;200;300;400;500;600;700;1000"
+                 begin="1.7s" dur="2s"
+                 calcMode="discrete"
+                 fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="line3">
+      <rect width="0" height="340">
+        <animate attributeName="width"
+                 from="0" to="1000"
+                 begin="3.9s" dur="2s"
+                 fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="line4">
+      <rect width="0" height="340">
+        <animate attributeName="width"
+                 from="0" to="1000"
+                 begin="6s" dur="1.5s"
+                 fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Terminal background -->
+  <rect width="1000" height="340" rx="14"
+        fill="#141416"/>
+
+  <rect x="1" y="1" width="998" height="338"
+        rx="14" fill="none" stroke="#3F3F46"/>
+
+  <!-- Window title bar -->
+  <path d="M14 0 H986 Q1000 0 1000 14 V48 H0 V14 Q0 0 14 0"
+        fill="#27272A"/>
+
+  <circle cx="24" cy="24" r="6" fill="#F43F5E"/>
+  <circle cx="44" cy="24" r="6" fill="#FBBF24"/>
+  <circle cx="64" cy="24" r="6" fill="#34D399"/>
+
+  <g font-family="Courier New, monospace">
+
+    <text x="500" y="29"
+          text-anchor="middle"
+          font-size="16" fill="#A1A1AA">
+      amin@crimson: ~
+    </text>
+
+    <!-- Terminal command -->
+    <text x="30" y="85"
+          font-size="18" fill="#F43F5E">
+      amin@crimson:~$
+      <tspan fill="#FAFAFA"> whoami</tspan>
+    </text>
+
+    <!-- About me -->
+    <g font-size="18" fill="#E4E4E7">
+
+      <text x="30" y="125"
+            clip-path="url(#line1)">
+        Hey, I'm Ahmad Amin.
+      </text>
+
+      <text x="30" y="165"
+            clip-path="url(#line2)">
+        A developer with technical skills in web development.
+      </text>
+
+      <text x="30" y="205"
+            clip-path="url(#line3)">
+        I enjoy experimenting with AI and exploring Linux.
+      </text>
+
+      <text x="30" y="245"
+            clip-path="url(#line4)">
+        Curious about technology and always willing to learn.
+      </text>
+
+    </g>
+
+    <!-- Final prompt -->
+    <g opacity="0">
+
+      <set attributeName="opacity"
+           to="1" begin="7.8s"/>
+
+      <text x="30" y="305"
+            font-size="18" fill="#F43F5E">
+        amin@crimson:~$
+      </text>
+
+      <!-- Blinking cursor -->
+      <rect x="195" y="289"
+            width="11" height="19"
+            fill="#F43F5E">
+
+        <animate attributeName="opacity"
+                 values="1;0;1"
+                 dur="1s"
+                 calcMode="discrete"
+                 repeatCount="indefinite"/>
+
+      </rect>
+    </g>
+
+  </g>
+</svg>
