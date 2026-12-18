@@ -1,0 +1,4 @@
+# Setup
+Copy all files (including hidden .github directory) into your public Ahmd-Amn/Ahmd-Amn repository. Back up any existing README first.
+Create a GitHub personal access token suitable for GraphQL contribution calendar access (a classic token with read:user is a starting point for public activity; private contributions depend on token permissions and profile visibility). Store it as repository Actions secret PROFILE_TOKEN, never in source code. Run Actions > Update Crimson City > Run workflow. The initial city is explicitly marked demo until the first successful run. The workflow runs daily and commits the refreshed SVG. Repository policies must permit Actions to write contents. The workflow has not been tested against your live account.
+Technology logos use the Devicon CDN; the three languages are verified primary languages from the five repository metadata records. Additional frameworks require manifest verification.
