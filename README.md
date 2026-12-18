@@ -23,9 +23,7 @@
 ## 01 / About me
 
 <div align="center">
-  <img src="assets/about-me.svg"
-       width="100%"
-       alt="Ahmad Amin — Web developer, AI and Linux enthusiast"/>
+  <img src="assets/about-me.svg" width="100%" alt="About Ahmad Amin" />
 </div>
 
 ## 02 / Project archive
