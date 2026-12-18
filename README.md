@@ -23,7 +23,9 @@
 ## 01 / About me
 
 <div align="center">
-  <img src="assets/about-me.svg" width="100%" alt="About Ahmad Amin" />
+  <img src="https://raw.githubusercontent.com/Ahmd-Amn/Ahmd-Amn/main/assets/about-me.svg?v=3"
+       width="100%"
+       alt="About Ahmad Amin" />
 </div>
 
 ## 02 / Project archive
