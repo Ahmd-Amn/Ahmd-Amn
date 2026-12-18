@@ -8,7 +8,7 @@
   <img src="https://img.icons8.com/fluency/96/domain.png" width="42" alt="Portfolio" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+<a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
@@ -22,7 +22,11 @@
 
 ## 01 / About me
 
-I build software for everyday problems — from workshop management and meal planning to campus mobility and community food sharing. I enjoy turning ideas into practical applications and learning along the way.
+<div align="center">
+  <img src="assets/about-me.svg"
+       width="100%"
+       alt="Ahmad Amin — Web developer, AI and Linux enthusiast"/>
+</div>
 
 ## 02 / Project archive
 
