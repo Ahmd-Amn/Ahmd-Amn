@@ -5,11 +5,11 @@
 <div align="center">
 
 <a href="https://ahmad-amin.vercel.app/" target="_blank">
-  <img src="https://img.icons8.com/fluency/96/domain.png" width="42" alt="Portfolio" />
+  <img src="assets/726056.png" width="42" alt="Portfolio" />
 </a>
 
 <a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
+  <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" color="white" />
 </a>
 
 <a href="https://github.com/Ahmd-Amn" target="_blank">
