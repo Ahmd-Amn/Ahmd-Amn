@@ -61,13 +61,13 @@
     <text x="500" y="29"
           text-anchor="middle"
           font-size="16" fill="#A1A1AA">
-      amin@crimson: ~
+      amin@ban: ~
     </text>
 
     <!-- Terminal command -->
     <text x="30" y="85"
           font-size="18" fill="#F43F5E">
-      amin@crimson:~$
+      amin@ban:~$
       <tspan fill="#FAFAFA"> whoami</tspan>
     </text>
 
@@ -104,7 +104,7 @@
 
       <text x="30" y="305"
             font-size="18" fill="#F43F5E">
-        amin@crimson:~$
+        amin@ban:~$
       </text>
 
       <!-- Blinking cursor -->
