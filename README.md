@@ -5,7 +5,8 @@
 <div align="center">
 
 <a href="https://ahmad-amin.vercel.app/" target="_blank"><img src="assets/portfolio.jpg" width="42" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" color="white" /></a>
+<a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="Facebook" /></a>
+<a href="https://www.facebook.com/share/1G6H4qbvUD/" target="_blank"><img src="assets/fb.png" width="42" alt="LinkedIn" /></a>
 <a href="https://github.com/Ahmd-Amn" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" /></a>
 
 </div>
