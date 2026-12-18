@@ -8,22 +8,54 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: crimson-city-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
 
-      - name: Render city
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate contribution city
         env:
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
         run: python3 scripts/update-city.py
 
-      - name: Commit city
+      - name: Commit and push city
+        shell: bash
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add assets/contribution-city.svg
-          git diff --cached --quiet || git commit -m 'Update contribution city'
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          git commit -m "Update contribution city"
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+
+            if git push origin HEAD:main; then
+              echo "Contribution city updated successfully."
+              exit 0
+            fi
+
+            echo "Push rejected, retrying..."
+          done
+
+          echo "Failed to push after 5 attempts."
+          exit 1
