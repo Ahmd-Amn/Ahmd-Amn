@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://ahmad-amin.vercel.app/" target="_blank">
-  <img src="assets/726056.png" width="42" alt="Portfolio" />
+  <img src="assets/portfolio.jpg" width="42" alt="Portfolio" />
 </a>
 
 <a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank">
