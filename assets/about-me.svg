@@ -108,7 +108,7 @@
       </text>
 
       <!-- Blinking cursor -->
-      <rect x="195" y="289"
+      <rect x="160" y="289"
             width="11" height="19"
             fill="#F43F5E">
 
