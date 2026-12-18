@@ -64,7 +64,5 @@
 
 <img src="assets/contribution-city.svg?v=2" width="100%" alt="Isometric pixel city representing daily GitHub contributions" />
 
-Each plot represents a day. Taller buildings represent more contributions; empty plots represent inactive days.
-
 ---
 <div align="center"><sub>DESIGNED TO BUILD. BUILT TO SOLVE.</sub></div>
