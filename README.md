@@ -2,7 +2,21 @@
 
 <img src="assets/crimson-studio.svg" alt="Ahmad Amin — Crimson Noir developer studio" width="100%" />
 
-[Portfolio](https://ahmad-amin.vercel.app/) · [GitHub](https://github.com/Ahmd-Amn)
+<div align="center">
+
+<a href="https://ahmad-amin.vercel.app/" target="_blank">
+  <img src="https://img.icons8.com/fluency/96/domain.png" width="42" alt="Portfolio" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/Ahmd-Amn" target="_blank">
+  <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" />
+</a>
+
+</div>
 
 </div>
 
@@ -23,16 +37,28 @@ I build software for everyday problems — from workshop management and meal pla
 ## 03 / Tech arsenal
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="48" alt="TypeScript" /> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="48" alt="Python" /> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" width="48" alt="Dart" />
 
-TypeScript · Python · Dart
+### Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,dart,php&theme=dark" />
+
+### Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,flask,flutter&theme=dark" />
+
+### Database & Backend
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&theme=dark" />
+
+### Development & Deployment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,vercel,figma&theme=dark" />
+
 </div>
 
 ## 04 / Activity log
 
-<img src="assets/contribution-city.svg" width="100%" alt="Isometric pixel city representing daily GitHub contributions" />
+<img src="assets/contribution-city.svg?v=2" width="100%" alt="Isometric pixel city representing daily GitHub contributions" />
 
 Each plot represents a day. Taller buildings represent more contributions; empty plots represent inactive days.
 
