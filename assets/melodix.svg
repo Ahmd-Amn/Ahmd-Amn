@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150">
+  <rect width="480" height="150" rx="10" fill="#202023"/>
+  <rect x="0" y="15" width="5" height="120" fill="#f43f5e"/>
+  <g font-family="monospace">
+    <text x="20" y="27" fill="#fb7185" font-size="13">PROJECT / 06</text>
+    <text x="20" y="61" fill="#fafafa" font-size="25" font-weight="bold">Melodix</text>
+    <text x="20" y="87" fill="#d4d4d8" font-size="16">YouTube Music player for Android</text>
+    <text x="20" y="110" fill="#a1a1aa" font-size="13">Search / recommendations / playlists</text>
+    <text x="20" y="135" fill="#fb7185" font-size="12">VIEW REPOSITORY &gt;</text>
+  </g>
+  <path d="M425 22h22v7h7v22h-7v7h-22v-7h-7V29h7Z" fill="#591d2d"/>
+  <path d="M431 34h10v12h-10Z" fill="#fb7185"/>
+</svg>

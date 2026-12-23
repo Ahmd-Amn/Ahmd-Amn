@@ -1,15 +1,11 @@
 <div align="center">
 
-<img src="assets/crimson-studio.svg" alt="Ahmad Amin — Crimson Noir developer studio" width="100%" />
+  <img src="assets/crimson-studio.svg" alt="Ahmad Amin — Crimson Noir developer studio" width="100%" />
 
-<div align="center">
-
-<a href="https://ahmad-amin.vercel.app/" target="_blank"><img src="assets/portfolio.jpg" width="42" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="Facebook" /></a>
-<a href="https://www.facebook.com/share/1G6H4qbvUD/" target="_blank"><img src="assets/fb.png" width="42" alt="LinkedIn" /></a>
-<a href="https://github.com/Ahmd-Amn" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" /></a>
-
-</div>
+  <a href="https://ahmad-amin.vercel.app/" target="_blank"><img src="assets/portfolio.jpg" width="42" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahmad-amin-abdullah-aba7092b4/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/share/1G6H4qbvUD/" target="_blank"><img src="assets/fb.png" width="42" alt="Facebook" /></a>
+  <a href="https://github.com/Ahmd-Amn" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" /></a>
 
 </div>
 
@@ -24,11 +20,12 @@
 ## 02 / Project archive
 
 <div align="center">
-<a href="https://github.com/Ahmd-Amn/FixHub"><img width="48%" src="assets/fixhub.svg" alt="FixHub — workshop management" /></a>
-<a href="https://github.com/Ahmd-Amn/personal-ai-cooking-meal-planning-assistant"><img width="48%" src="assets/meal.svg" alt="AI Meal Planner" /></a>
-<a href="https://github.com/Ahmd-Amn/UMT_RideShare"><img width="48%" src="assets/ride.svg" alt="UMT RideShare" /></a>
-<a href="https://github.com/Ahmd-Amn/ErrorX_Food_Hunger"><img width="48%" src="assets/food.svg" alt="ErrorX Food Hunger" /></a>
-<a href="https://github.com/Ahmd-Amn/Portfolio"><img width="48%" src="assets/portfolio.svg" alt="Developer portfolio" /></a>
+  <a href="https://github.com/Ahmd-Amn/FixHub"><img width="48%" src="assets/fixhub.svg" alt="FixHub — workshop management" /></a>
+  <a href="https://github.com/Ahmd-Amn/personal-ai-cooking-meal-planning-assistant"><img width="48%" src="assets/meal.svg" alt="AI Meal Planner" /></a>
+  <a href="https://github.com/Ahmd-Amn/UMT_RideShare"><img width="48%" src="assets/ride.svg" alt="UMT RideShare" /></a>
+  <a href="https://github.com/Ahmd-Amn/ErrorX_Food_Hunger"><img width="48%" src="assets/food.svg" alt="ErrorX Food Hunger" /></a>
+  <a href="https://github.com/Ahmd-Amn/Portfolio"><img width="48%" src="assets/portfolio.svg" alt="Developer portfolio" /></a>
+  <a href="https://github.com/Ahmd-Amn/Melodix"><img width="48%" src="assets/melodix.svg" alt="Melodix — YouTube Music player for Android" /></a>
 </div>
 
 ## 03 / Tech arsenal
