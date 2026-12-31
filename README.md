@@ -21,11 +21,11 @@
 
 <div align="center">
   <a href="https://github.com/Ahmd-Amn/FixHub"><img width="48%" src="assets/fixhub.svg" alt="FixHub — workshop management" /></a>
+  <a href="https://github.com/Ahmd-Amn/Melodix"><img width="48%" src="assets/melodix.svg" alt="Melodix — YouTube Music player for Android" /></a>
   <a href="https://github.com/Ahmd-Amn/personal-ai-cooking-meal-planning-assistant"><img width="48%" src="assets/meal.svg" alt="AI Meal Planner" /></a>
   <a href="https://github.com/Ahmd-Amn/UMT_RideShare"><img width="48%" src="assets/ride.svg" alt="UMT RideShare" /></a>
   <a href="https://github.com/Ahmd-Amn/ErrorX_Food_Hunger"><img width="48%" src="assets/food.svg" alt="ErrorX Food Hunger" /></a>
   <a href="https://github.com/Ahmd-Amn/Portfolio"><img width="48%" src="assets/portfolio.svg" alt="Developer portfolio" /></a>
-  <a href="https://github.com/Ahmd-Amn/Melodix"><img width="48%" src="assets/melodix.svg" alt="Melodix — YouTube Music player for Android" /></a>
 </div>
 
 ## 03 / Tech arsenal
